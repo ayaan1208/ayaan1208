@@ -1,35 +1,21 @@
-### Hi, I'm **Ayan Pathan** 👋
+# Ayan Pathan
 
-Full-stack / AI builder. I ship products end-to-end — from client storefronts to personal automation agents.
+**Software Engineer | Backend Systems · Cloud Infrastructure · DevOps**
 
-**📍 Canada** · Open to building useful tools around **cloud, AI workflows, and learning products**
+I work on backend systems, payment integrations and cloud-based applications, with experience across fintech and product engineering.
 
----
+My work spans Java, Python, distributed application services, API integrations, and cloud infrastructure. I also build products independently through **FORWRD Labs** ([forwrd.in](https://forwrd.in)), including LoadIQ, a logistics optimisation platform.
 
-### Currently building
+**Technologies**
 
-- **[THE FINARY](https://github.com/ayaan1208/the-finary)** — personal daily commute newspaper: world + finance + AWS learning chain + practice drills, emailed as a PDF every morning  
-- Client work across e-commerce & product engineering
+- **Languages:** `Java`, `Python`, `JavaScript`, `TypeScript`, `SQL`, `Dart`
+- **Backend & APIs:** `Spring Boot`, `Node.js`, `Express.js`, `Flask`, `REST APIs`
+- **Frontend & Mobile:** `React`, `React Native`, `Flutter`, `Expo`
+- **Cloud:** `AWS`, `Microsoft Azure`, `Google Cloud (GCP)`, `Firebase`
+- **DevOps & Infrastructure:** `Docker`, `Kubernetes`, `Terraform`, `GitHub Actions`, `CI/CD`, `Linux`, `IAM`
+- **Databases:** `MySQL`, `Firestore`, `MongoDB`
+- **Data & Machine Learning:** `Pandas`, `Scikit-learn`, `Jupyter`, `Clustering`, `Azure LLM`
+- **Monitoring & Tools:** `Datadog`, `Git`, `Jira`, `Vercel`
+- **Integrations:** `PhonePe`, `Juspay`, `MoneyHash`, `Google Maps`, `FCM`, `Twilio`, `Fast2SMS`
 
-### Featured projects
-
-| Project | What it is |
-|---------|------------|
-| [THE FINARY](https://github.com/ayaan1208/the-finary) | Daily personalized briefing → learn → practice automation |
-| [SenseGrass ChatBot](https://github.com/ayaan1208/SenseGrass_ChatBot) | Text + image chatbot |
-| [GooglePayClone](https://github.com/ayaan1208/GooglePayClone) | Simplified payments flow (structure + error handling) |
-| [Store-and-Solve Algebraic Equation](https://github.com/ayaan1208/Store-and-Solve-Algebraic-Equation) | Spring Boot + postfix evaluation |
-| [toll-plaza-assignment](https://github.com/ayaan1208/toll-plaza-assignment) | Toll count between pins |
-
-### Stack I use a lot
-
-`React` · `Node` · `Python` · `Spring Boot` · `AWS` · `Vercel` · `Flutter` · `SQL`
-
-### Connect
-
-- LinkedIn: [ayan-khan-349562210](https://www.linkedin.com/in/ayan-khan-349562210)
-- Email: ayanpathan012@gmail.com
-
----
-
-⭐ Building in public when it helps others learn with me.
+[Portfolio](https://workwithayan.web.app) · [LinkedIn](https://www.linkedin.com/in/ayan-khan-349562210) · [Email](mailto:ayanpathan012@gmail.com)
